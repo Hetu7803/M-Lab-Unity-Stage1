@@ -4,7 +4,7 @@ M Lab is an original Unity first-person mobile aim trainer. Stage 1 targets Andr
 
 ## Get the Unity project
 
-Download and extract [the complete Unity project archive](./M_Lab_Unity_Stage1_Source.zip). It preserves the Unity folder layout, Stage 1 report, and phone screenshots. The individual files shown at the repository root are not a runnable Unity project; use the extracted `M_Lab_Unity_Stage1` folder.
+The repository includes the normal Unity project folders. Clone or download the repository, then open its root folder in Unity Editor `6000.7.1f1`. The [complete project archive](./M_Lab_Unity_Stage1_Source.zip) is also provided as an alternate download and includes the Stage 1 report and phone screenshots.
 
 ## Build
 
