@@ -43,6 +43,8 @@ The previous Stage 1 checks for pausing, reload ammunition, weapon-specific ammu
 
 ## Approval and publishing
 
-Stage 1 remains **unapproved**; Stage 2 has not started. A private GitHub repository was created on 2027-01-01: [Hetu7803/M-Lab-Unity-Stage1](https://github.com/Hetu7803/M-Lab-Unity-Stage1). It is still empty; the project has not been uploaded. A clean local Git commit (`8d7c7f5`) contains 64 source, settings, report, and screenshot files (about 1.57 MiB), with generated Unity caches, builds, logs, APKs, and credential files excluded by `.gitignore`.
+Stage 1 remains **unapproved**; Stage 2 has not started. The project is published in the public repository [Hetu7803/M-Lab-Unity-Stage1](https://github.com/Hetu7803/M-Lab-Unity-Stage1).
 
-The local Git installation lacks its HTTPS transport helper, so the push attempt failed. The GitHub upload page was opened while signed in, but UI interaction was interrupted by active user input before any files were selected or uploaded. The Unity project and APK remain on the D: drive.
+The GitHub web uploader placed the individual project files at the repository root instead of preserving their folders. Use [M_Lab_Unity_Stage1_Source.zip](./M_Lab_Unity_Stage1_Source.zip) and extract it before opening the project in Unity; the archive preserves the correct Unity folder layout, report, and screenshots. It contains 64 tracked project files (about 1.57 MiB uncompressed), excluding Unity caches, build outputs, APKs, and credentials.
+
+The local Git installation still lacks its HTTPS transport helper, so this publication was made through GitHub's upload page rather than `git push`. The latest APK remains on the D: drive and is not included in the repository.
